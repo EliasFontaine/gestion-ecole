@@ -12,3 +12,6 @@ class Bulletin:
         if not self.notes:
             return 0
         return sum(n.valeur for n in self.notes) / len(self.notes)
+
+    def __str__(self):
+        return f"{self.eleve} et {self.num_etudiant}"
