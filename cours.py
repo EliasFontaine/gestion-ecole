@@ -1,3 +1,4 @@
+#test
 class Bulletin:
     def __init__(self, eleve,num_etudiant):
         self.eleve = eleve
