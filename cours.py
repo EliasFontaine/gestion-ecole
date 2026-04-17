@@ -1,7 +1,8 @@
 class Bulletin:
-    def __init__(self, eleve):
+    def __init__(self, eleve,num_etudiant):
         self.eleve = eleve
         self.notes = []
+        self.num_etudiant = num_etudiant
 
     def ajouter_note(self, note):
         self.notes.append(note)
